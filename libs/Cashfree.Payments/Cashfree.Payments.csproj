@@ -10,12 +10,14 @@
     <Version>1.0.0</Version>
     <Authors>Harish</Authors>
     <PackageLicenseFile>LICENSE</PackageLicenseFile>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
     <PackageTags>cashfree;payments;upi;checkout;webhook;aspnetcore</PackageTags>
     <Description>Unofficial Cashfree hosted checkout, UPI payment mode, webhook verification and UPI ID validation for ASP.NET Core. Not affiliated with Cashfree Payments.</Description>
   </PropertyGroup>
 
   <ItemGroup>
     <None Include="LICENSE" Pack="true" PackagePath="\" />
+    <None Include="README.md" Pack="true" PackagePath="\" />
   </ItemGroup>
 
   <ItemGroup>
