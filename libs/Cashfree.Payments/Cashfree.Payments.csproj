@@ -7,7 +7,7 @@
     <RootNamespace>Cashfree.Payments</RootNamespace>
     <PackageId>Cashfree.PaymentGateway</PackageId>
     <Title>Cashfree Payment Gateway</Title>
-    <Version>1.0.0</Version>
+    <Version>1.0.1</Version>
     <Authors>Harish</Authors>
     <PackageLicenseFile>LICENSE</PackageLicenseFile>
     <PackageReadmeFile>README.md</PackageReadmeFile>
