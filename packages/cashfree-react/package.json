@@ -1,0 +1,36 @@
+{
+  "name": "cashfree-payment-gateway-react",
+  "version": "1.0.0",
+  "description": "Unofficial React components and hooks for Cashfree hosted checkout, UPI payment mode and UPI ID validation.",
+  "author": "Harish",
+  "license": "MIT",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./styles.css": "./src/styles.css"
+  },
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "test": "vitest run"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18"
+  },
+  "dependencies": {
+    "@cashfreepayments/cashfree-js": "^1.0.7"
+  },
+  "devDependencies": {
+    "vitest": "^3.2.4"
+  },
+  "keywords": [
+    "cashfree",
+    "payments",
+    "upi",
+    "checkout",
+    "react"
+  ]
+}

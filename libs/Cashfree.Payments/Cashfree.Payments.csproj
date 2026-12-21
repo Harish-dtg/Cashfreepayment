@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>Cashfree.Payments</RootNamespace>
+    <PackageId>Cashfree.PaymentGateway</PackageId>
+    <Title>Cashfree Payment Gateway</Title>
+    <Version>1.0.0</Version>
+    <Authors>Harish</Authors>
+    <PackageLicenseFile>LICENSE</PackageLicenseFile>
+    <PackageTags>cashfree;payments;upi;checkout;webhook;aspnetcore</PackageTags>
+    <Description>Unofficial Cashfree hosted checkout, UPI payment mode, webhook verification and UPI ID validation for ASP.NET Core. Not affiliated with Cashfree Payments.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="LICENSE" Pack="true" PackagePath="\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="8.0.11" />
+  </ItemGroup>
+
+</Project>

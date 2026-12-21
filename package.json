@@ -1,0 +1,8 @@
+{
+  "name": "cashfree-workspace",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "apps/web"
+  ]
+}

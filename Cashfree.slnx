@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/apps/" />
+  <Folder Name="/apps/api/">
+    <Project Path="apps/api/CashfreeApi.csproj" />
+  </Folder>
+  <Folder Name="/libs/">
+    <Project Path="libs/Cashfree.Payments.Tests/Cashfree.Payments.Tests.csproj" />
+    <Project Path="libs/Cashfree.Payments/Cashfree.Payments.csproj" />
+  </Folder>
+</Solution>
