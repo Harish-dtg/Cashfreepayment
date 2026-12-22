@@ -25,6 +25,11 @@ jobs:
           node-version: "20"
       - run: npm ci
       - run: npm test --workspace packages/cashfree-react
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e "packages/cashfree-python[test]"
+      - run: python -m pytest packages/cashfree-python
 
   publish-nuget:
     needs: test
@@ -59,3 +64,22 @@ jobs:
         run: npm publish --access public
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+
+  publish-pypi:
+    needs: test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build
+        working-directory: packages/cashfree-python
+        run: |
+          pip install build
+          python -m build
+      - name: Publish to PyPI
+        uses: pypa/gh-action-pypi-publish@release/v1
+        with:
+          password: ${{ secrets.PYPI_API_TOKEN }}
+          packages-dir: packages/cashfree-python/dist/

@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cashfree-payment-gateway"
+version = "1.0.0"
+description = "Unofficial Python client for Cashfree hosted checkout: create orders, check status, verify webhooks and validate UPI IDs."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Harish" }]
+requires-python = ">=3.9"
+keywords = ["cashfree", "payments", "upi", "checkout", "webhook"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Topic :: Office/Business :: Financial",
+]
+dependencies = ["requests>=2.31"]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -17,3 +17,10 @@ artifacts/
 !.env.example
 appsettings.Local.json
 secrets.json
+
+# Python build output
+build/
+*.egg-info/
+__pycache__/
+.pytest_cache/
+.venv/
